@@ -1,0 +1,75 @@
+{
+  "experiment_id": "hybrid-x25519mlkem768",
+  "protocol": "TLSv1.3",
+  "configured_group": "X25519MLKEM768",
+  "warmup_trials": 3,
+  "requested_trials": 30,
+  "measured_trials": 30,
+  "successful_trials": 30,
+  "failed_trials": 0,
+  "success_rate": 1.0,
+  "pcap_measurement_pass_trials": 30,
+  "pcap_measurement_error_trials": 0,
+  "pcap_metrics": {
+    "frame_count": {
+      "count": 30,
+      "mean": 15.966666666666667,
+      "min": 15,
+      "max": 16,
+      "total": 479
+    },
+    "client_to_server_payload_bytes": {
+      "count": 30,
+      "mean": 1522.0,
+      "min": 1522,
+      "max": 1522,
+      "total": 45660
+    },
+    "server_to_client_payload_bytes": {
+      "count": 30,
+      "mean": 2987.0,
+      "min": 2987,
+      "max": 2987,
+      "total": 89610
+    },
+    "total_tcp_payload_bytes": {
+      "count": 30,
+      "mean": 4509.0,
+      "min": 4509,
+      "max": 4509,
+      "total": 135270
+    },
+    "client_to_server_payload_packets": {
+      "count": 30,
+      "mean": 3.0,
+      "min": 3,
+      "max": 3,
+      "total": 90
+    },
+    "server_to_client_payload_packets": {
+      "count": 30,
+      "mean": 4.0,
+      "min": 4,
+      "max": 4,
+      "total": 120
+    },
+    "tcpdump_packets_dropped": {
+      "count": 30,
+      "mean": 0.0,
+      "min": 0,
+      "max": 0,
+      "total": 0
+    }
+  },
+  "elapsed_metric": "s_client process elapsed time; not TLS-only handshake latency",
+  "mean_elapsed_seconds": 0.05919676440007606,
+  "min_elapsed_seconds": 0.022706644000209053,
+  "max_elapsed_seconds": 0.13622374000078707,
+  "measurement_limitations": [
+    "TCP payload byte counts cover the captured connection, not isolated TLS handshake bytes.",
+    "Elapsed time measures s_client process duration, not TLS-only handshake latency.",
+    "PCAP aggregate statistics include only trials with successful PCAP measurement.",
+    "Warm-up trials are excluded from aggregate statistics."
+  ],
+  "created_utc": "2026-12-01T12:51:47.146927+00:00"
+}

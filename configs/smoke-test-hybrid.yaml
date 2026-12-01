@@ -1,0 +1,8 @@
+﻿experiment:
+  id: smoke-test-hybrid
+  description: Single trial hybrid runner validation
+  protocol: TLSv1.3
+  group: X25519MLKEM768
+  trials: 1
+  warmup_trials: 0
+  measurement_status: smoke_test

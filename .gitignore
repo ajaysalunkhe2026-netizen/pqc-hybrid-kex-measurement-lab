@@ -1,0 +1,25 @@
+# Private keys and secrets
+*.key
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Raw captures and logs
+results/**/raw/
+*.pcap
+*.pcapng
+*.log
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db

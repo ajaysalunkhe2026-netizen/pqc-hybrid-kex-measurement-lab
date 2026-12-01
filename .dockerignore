@@ -1,0 +1,12 @@
+.git
+.gitignore
+.vscode
+__pycache__
+*.pyc
+.venv
+venv
+.env
+.env.*
+results/
+evidence/
+experiments/

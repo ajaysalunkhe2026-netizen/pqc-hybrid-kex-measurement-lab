@@ -1,0 +1,8 @@
+﻿experiment:
+  id: smoke-test-x25519
+  description: Single trial runner validation
+  protocol: TLSv1.3
+  group: X25519
+  trials: 1
+  warmup_trials: 0
+  measurement_status: smoke_test

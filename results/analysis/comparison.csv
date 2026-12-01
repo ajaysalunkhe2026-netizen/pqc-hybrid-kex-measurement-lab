@@ -1,0 +1,9 @@
+metric,baseline_mean,hybrid_mean,absolute_difference,percentage_change,ratio,status
+elapsed_seconds,0.05956174216680665,0.05919676440007606,-0.0003649777667305912,-0.6127721477797718,0.9938722785222023,OK
+pcap_frame_count,16.0,15.966666666666667,-0.033333333333333215,-0.2083333333333326,0.9979166666666667,OK
+client_to_server_payload_bytes,346.0,1522.0,1176.0,339.8843930635838,4.398843930635838,OK
+server_to_client_payload_bytes,1899.0,2987.0,1088.0,57.29331226961558,1.5729331226961558,OK
+total_tcp_payload_bytes,2245.0,4509.0,2264.0,100.84632516703786,2.0084632516703786,OK
+client_to_server_payload_packets,3.0,3.0,0.0,0.0,1.0,OK
+server_to_client_payload_packets,4.0,4.0,0.0,0.0,1.0,OK
+tcpdump_packets_dropped,0.0,0.0,0.0,,,OK
